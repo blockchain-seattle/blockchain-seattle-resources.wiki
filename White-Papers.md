@@ -1,3 +1,10 @@
+## Satoshi Whitepaper
+
+[bitcoin.org](https://bitcoin.org/bitcoin.pdf) - [Translations](https://bitcoin.org/en/bitcoin-paper)
+[bitcoin.com](https://www.bitcoin.com/bitcoin.pdf)
+[archive.org](https://archive.org/details/BitcoinAPeer-to-PeerElectronicCashSystem)
+[Satoshi Nakamoto Institute](http://nakamotoinstitute.org/bitcoin/)
+
 [A Fistful of Bitcoins: Characterizing Payments Among Men with No Names](http://cseweb.ucsd.edu/~smeiklejohn/files/imc13.pdf) - University of San Diego California
 
 [A brave new world? What impact will distributed ledger technology have on the financial industry?](https://www.ecb.europa.eu/paym/pdf/infocus/20160422_infocus_dlt.pdf) -  The European Central Bank
@@ -10,7 +17,9 @@
 
 [Bitcoin as Money?](http://www.bostonfed.org/economic/current-policy-perspectives/2014/cpp1404.pdf) - Stephanie Lo and J. Christina Wang
 
-[Bitcoin](http://research.microsoft.com/pubs/156072/bitcoin.pdf) - Microsoft Research
+[The Counterparty Platform](http://counterparty.io/platform/) - A platform that’s focused on the financial aspects of a peer-to-peer financial platform that extends Bitcoin’s functionality.
+
+[Bitcoin (Microsoft)](http://research.microsoft.com/pubs/156072/bitcoin.pdf) - Microsoft Research
 
 [BlockChain Technology Beyond Bitcoin](http://scet.berkeley.edu/wp-content/uploads/BlockchainPaper.pdf) - University of California,Berkeley
 
@@ -35,3 +44,7 @@
 [The Impact and Potential of Blockchain on the Securities Transaction Lifecycle](http://www.zyen.com/Publications/The%20Impact%20and%20Potential%20of%20Blockchain%20on%20the%20Securities%20Transaction%20Lif....pdf) - The Swift Institute
 
 [World Citizenship by Creating Affordable Private Passport Service](https://docs.google.com/document/d/1hq52GT0sQ8mJBZ3_qr-LIpZTBFqIDA2WV8vb_1m8i4U/edit#) - Chris Ellis
+
+## Other Lists
+
+[Ultimate list of bitcoin and blockchain whitepapers](http://startupmanagement.org/2014/12/16/the-ultimate-list-of-bitcoin-and-blockchain-white-papers/)
