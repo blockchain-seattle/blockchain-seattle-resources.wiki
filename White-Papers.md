@@ -1,9 +1,14 @@
 ## Satoshi Whitepaper
 
 [bitcoin.org](https://bitcoin.org/bitcoin.pdf) - [Translations](https://bitcoin.org/en/bitcoin-paper)
+
 [bitcoin.com](https://www.bitcoin.com/bitcoin.pdf)
+
 [archive.org](https://archive.org/details/BitcoinAPeer-to-PeerElectronicCashSystem)
+
 [Satoshi Nakamoto Institute](http://nakamotoinstitute.org/bitcoin/)
+
+## White Papers
 
 [A Fistful of Bitcoins: Characterizing Payments Among Men with No Names](http://cseweb.ucsd.edu/~smeiklejohn/files/imc13.pdf) - University of San Diego California
 
