@@ -20,7 +20,7 @@
 
 [21.co](https://21.co/learn) - Bitcoin Micropayments
 
-[Request402](https://www.request402.com) - Example of API built with bitcoin micropayments.
+[Request402](https://web.archive.org/web/20171015001602/https://www.request402.com/) - Example of API built with bitcoin micropayments. No longer works. (Links to archived page as an example.)
 
 [Everledger](http://www.everledger.io/api_guide)
 
